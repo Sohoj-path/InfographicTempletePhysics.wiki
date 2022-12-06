@@ -3,7 +3,7 @@
 
  Information Updates 
 ============================= 
-Till 24-11-2022, we are going to work on the concept of the project and observe the other team members research about the project.
+Till 25-11-2022, we are going to work on the concept of the project and observe the other team members research about the project.
 
 
 Decisions Needed 
